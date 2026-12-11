@@ -68,7 +68,7 @@ __metadata:
     dotenv: 18.0.9
     esbuild: 0.28.2
     prettier: 3.9.10
-    svelte: 5.57.2
+    svelte: 5.60.2
     typescript: ^5.9.3
     vite: 8.3.5
   bin:
@@ -796,10 +796,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"devalue@npm:^5.8.1, devalue@npm:^5.9.2":
+"devalue@npm:^5.8.1":
   version: 5.9.4
   resolution: "devalue@npm:5.9.4"
   checksum: 03d461fb71e8c8f262514777af2b832e47baa7b6555bb792c19a9208556019084f4b6175a73cfde15cf1f240e1d71e5f0cccc56c276ebcbcc1cf91a73327e22b
+  languageName: node
+  linkType: hard
+
+"devalue@npm:^6.0.4":
+  version: 6.0.4
+  resolution: "devalue@npm:6.0.4"
+  checksum: 8135b07d46324a1feefce30126e56909b438e2e873a62302b69f1bde71f0c949820742d051912cc1cac354fd241513807856d1e7bc19653839e2957568857df3
   languageName: node
   linkType: hard
 
@@ -952,9 +959,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"esrap@npm:^2.3.6":
-  version: 2.4.0
-  resolution: "esrap@npm:2.4.0"
+"esrap@npm:^2.4.2":
+  version: 2.4.2
+  resolution: "esrap@npm:2.4.2"
   dependencies:
     "@jridgewell/sourcemap-codec": ^1.4.15
   peerDependencies:
@@ -962,7 +969,7 @@ __metadata:
   peerDependenciesMeta:
     "@typescript-eslint/types":
       optional: true
-  checksum: 895a8b1c99731d0c556d966bc093c25d2687303ece1affa910c0641862e54622d02cb2f4148695190f39b3bb2ea9ec44f78b9a4ca3862557dd3d722b6d50ac9e
+  checksum: 49d75d89961cf0bf8e9a4da4d856a1af0df682d60b24d4bcfbaa38b3eaca2f4af69e174ed88706326d6eafda6fa5cf7805eb0e65d7c8734cb4b369ab9d975af4
   languageName: node
   linkType: hard
 
@@ -1897,9 +1904,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte@npm:5.57.2":
-  version: 5.57.2
-  resolution: "svelte@npm:5.57.2"
+"svelte@npm:5.60.2":
+  version: 5.60.2
+  resolution: "svelte@npm:5.60.2"
   dependencies:
     "@jridgewell/remapping": ^2.3.5
     "@jridgewell/sourcemap-codec": ^1.6.0
@@ -1909,14 +1916,14 @@ __metadata:
     aria-query: 5.3.1
     axobject-query: ^4.1.0
     clsx: ^2.1.1
-    devalue: ^5.9.2
+    devalue: ^6.0.4
     esm-env: ^1.2.1
-    esrap: ^2.3.6
+    esrap: ^2.4.2
     is-reference: ^3.0.3
     locate-character: ^3.0.0
     magic-string: ^0.30.11
     zimmerframe: ^1.1.2
-  checksum: 9add4d54bc5ec53d84e90b1eef8a1e2871a2a23736ed525efea81d976376cdba8ee7402576ad7b14803b8aa87133fbc80287f98a30ead5a0c413580e263bf79f
+  checksum: 17afec74d98b995b5b2fdb3cf356348a9d70745a1030ca49caaab7e6d559943e591e8de3be052d28eb532097713098a7918978b920deb8946a4cbcb67ca0e5d8
   languageName: node
   linkType: hard
 
